@@ -31,7 +31,7 @@ SIM_BASE := ./sim_$(RTL_TOP)
 WAVE_BASE := ./waves
 
 # Testbench Directories
-UVM_ROOT ?= /home/razi/eda/designs/SystemVerilog/sv-uvm/uvm-verilator
+UVM_ROOT ?= /foss/designs/uvm-verilator
 
 # Collect all RTL Verilog files
 RTL_SOURCES := $(shell find $(RTL_BASE) -name "*.v")
